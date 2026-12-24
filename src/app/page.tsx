@@ -6,6 +6,9 @@ import MarketIntelligence from "@/components/MarketIntelligence";
 import Awards from "@/components/Awards";
 import ConsultationBanner from "@/components/ConsultationBanner";
 import WhyInvestoXpert from "@/components/WhyInvestoXpert";
+import OurPresence from "@/components/OurPresence";
+import VideoTestimonials from "@/components/VideoTestimonials";
+import PastEvents from "@/components/PastEvents";
 
 export default function HomePage() {
   return (
@@ -18,6 +21,9 @@ export default function HomePage() {
       <Awards />
       <ConsultationBanner />
       <WhyInvestoXpert />
+      <OurPresence />
+      <VideoTestimonials />
+      <PastEvents />
     </main>
   );
 }
