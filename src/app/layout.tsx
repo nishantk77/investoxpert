@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Poppins } from "next/font/google";
 import "./globals.css";
 
-
 const poppins = Poppins({
   variable: "--font-poppins",
   subsets: ["latin"],
@@ -11,22 +10,14 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   title: "InvestoXpert | Real Estate Advisory",
-  description: 
+  description:
     "Explore verified residential and commercial projects across India with InvestoXpert.",
 };
 
-
-
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="en"
-      className={`${poppins.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">
-        
-        {children}
-        </body>
+    <html lang="en" className={`${poppins.variable} h-full antialiased`}>
+      <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
 }

@@ -44,8 +44,7 @@ export default function Awards() {
         />
 
         <div className="mt-3 grid gap-x-9 gap-y-10 lg:grid-cols-2">
-          
-        {awards.map((award) => (
+          {awards.map((award) => (
             <MediaCard
               key={award.title}
               image={award.image}
@@ -56,8 +55,6 @@ export default function Awards() {
               <span className="text-[11px] font-medium text-heading">{award.source}</span>
             </MediaCard>
           ))}
-
-
         </div>
 
         <a

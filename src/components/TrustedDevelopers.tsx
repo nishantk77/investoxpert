@@ -11,15 +11,13 @@ const developers = [
   { name: "Emaar", src: "/logos/developers/emaar.svg", width: 64, height: 25 },
 ];
 
-
 export default function TrustedDevelopers() {
   return (
     <section className="bg-soft py-9">
       <Container className="flex flex-wrap items-center justify-center gap-x-8 gap-y-6 lg:flex-nowrap lg:justify-between lg:gap-6">
-        
         <p className="w-full border-heading py-1 text-center text-xs font-medium uppercase leading-relaxed text-heading lg:w-auto lg:border-r lg:pr-10 lg:text-left">
-        Our trusted <br className="hidden lg:block" /> developers
-         </p>
+          Our trusted <br className="hidden lg:block" /> developers
+        </p>
 
         {developers.map((dev) => (
           <Image

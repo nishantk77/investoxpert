@@ -38,10 +38,7 @@ export default function WhyInvestoXpert() {
             Backed by market expertise, trusted partnerships, and a client-first approach, we help
             investors make informed real estate decisions with confidence.
           </p>
-          <a
-            href="#"
-            className="mt-2 flex items-center gap-3 text-[11px] font-medium text-heading"
-          >
+          <a href="#" className="mt-2 flex items-center gap-3 text-[11px] font-medium text-heading">
             Know more about us <ArrowRight size={14} className="text-primary" />
           </a>
         </div>

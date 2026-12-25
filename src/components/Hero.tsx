@@ -1,6 +1,6 @@
 import Image from "next/image";
-import { ChevronDown, Search, Sparkles } from "lucide-react";
 import Container from "@/components/Container";
+import PropertySearch from "@/components/PropertySearch";
 
 export default function Hero() {
   return (
@@ -44,54 +44,12 @@ export default function Hero() {
           </span>
         </h1>
         <p className="mt-6 max-w-[490px] text-base leading-[1.6] lg:text-xl">
-          We don&rsquo;t just help you find a property. From identifying
-          high-potential opportunities to supporting you beyond the purchase,
-          InvestoXpert brings the expertise needed to help you invest with
-          confidence all across India.
+          We don&rsquo;t just help you find a property. From identifying high-potential
+          opportunities to supporting you beyond the purchase, InvestoXpert brings the expertise
+          needed to help you invest with confidence all across India.
         </p>
 
-        <div className="mt-10 lg:mt-[95px]">
-          <div className="flex">
-            <button className="h-12 flex-1 rounded-tl-lg bg-white/40 text-lg font-medium lg:h-[68px] lg:w-[158px] lg:flex-none lg:text-2xl">
-              Buy
-            </button>
-            <button className="h-12 flex-1 bg-white/15 text-lg font-medium text-white/80 lg:h-[68px] lg:w-[158px] lg:flex-none lg:text-2xl">
-              Rent
-            </button>
-            <button className="flex h-12 flex-1 items-center justify-center gap-2 rounded-tr-lg bg-white/15 text-lg font-medium text-white/80 lg:h-[68px] lg:w-[170px] lg:flex-none lg:text-2xl">
-              AI <Sparkles size={22} />
-            </button>
-          </div>
-
-          <div className="flex flex-col gap-5 rounded-b-lg bg-white p-5 text-heading lg:flex-row lg:items-center lg:gap-10 lg:rounded-tr-lg lg:px-8 lg:py-[42px]">
-            <div className="border-b border-line pb-4 lg:w-[240px] lg:border-b-0 lg:border-r lg:pb-0 lg:pl-7">
-              <p className="text-base text-body/70 lg:text-[22px]">Type</p>
-              <button className="mt-1 flex items-center gap-3 text-xl lg:text-[26px]">
-                Residential <ChevronDown size={26} />
-              </button>
-            </div>
-
-            <div className="flex-1">
-              <p className="text-base text-body/70 lg:text-[22px]">Where</p>
-              <div className="mt-2 flex items-center gap-3 text-muted">
-                <Search size={20} />
-                <input
-                  type="text"
-                  placeholder="Search by location, project, builder, PIN code, or ask AI..."
-                  className="w-full bg-transparent text-sm text-heading outline-none placeholder:text-muted"
-                />
-                <Sparkles size={18} />
-              </div>
-            </div>
-
-            <a
-              href="#projects"
-              className="rounded-lg bg-primary px-6 py-4 text-center text-base font-medium text-white lg:px-[42px] lg:py-6 lg:text-xl"
-            >
-              Browse Properties
-            </a>
-          </div>
-        </div>
+        <PropertySearch />
       </Container>
     </section>
   );

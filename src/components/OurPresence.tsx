@@ -19,13 +19,15 @@ const offices = [
   {
     city: "Dubai",
     badge: "Experience Centre",
-    address: "2107, Conrad Business Towers, Next to World Trade Center Metro Station, Sheikh Zayed Road, Dubai, UAE",
+    address:
+      "2107, Conrad Business Towers, Next to World Trade Center Metro Station, Sheikh Zayed Road, Dubai, UAE",
     image: "/images/offices/dubai.webp",
   },
   {
     city: "Mumbai (Thane West)",
     badge: "Experience Centre",
-    address: "B-804, 8th Floor, B-Wing, Lodha Supremus, Kolshet Road, Thane (West), Mumbai, Maharashtra 400607",
+    address:
+      "B-804, 8th Floor, B-Wing, Lodha Supremus, Kolshet Road, Thane (West), Mumbai, Maharashtra 400607",
     image: "/images/offices/mumbai.webp",
   },
   {
@@ -43,22 +45,34 @@ const offices = [
   {
     city: "Hyderabad",
     badge: "Head Office",
-    address: "Manjeera Trinity Corporate, #206, JNTU-HITECH City Road, KPHB 3rd Phase, Kukatpally, Telangana 500072",
+    address:
+      "Manjeera Trinity Corporate, #206, JNTU-HITECH City Road, KPHB 3rd Phase, Kukatpally, Telangana 500072",
     image: "/images/offices/hyderabad.webp",
   },
   {
     city: "Kolkata",
     badge: "Head Office",
-    address: "Mani Casadona, Unit No. 5WS2E, 5th Floor, Plot No. IIF/04, Action Area II-F, Newtown, Kolkata, West Bengal 700156",
+    address:
+      "Mani Casadona, Unit No. 5WS2E, 5th Floor, Plot No. IIF/04, Action Area II-F, Newtown, Kolkata, West Bengal 700156",
     image: "/images/offices/kolkata.webp",
   },
 ];
 
 const stats = [
   { icon: Building2, value: "8", label: "Experience Centres", note: "Across India’s key markets" },
-  { icon: Users, value: "200+", label: "Investment Advisors", note: "Certified real estate experts" },
+  {
+    icon: Users,
+    value: "200+",
+    label: "Investment Advisors",
+    note: "Certified real estate experts",
+  },
   { icon: Handshake, value: "5,000+", label: "Client Meetings", note: "Successful consultations" },
-  { icon: MapPin, value: "", label: "Pan India Presence", note: "Strong footprint. Local expertise. National reach." },
+  {
+    icon: MapPin,
+    value: "",
+    label: "Pan India Presence",
+    note: "Strong footprint. Local expertise. National reach.",
+  },
 ];
 
 export default function OurPresence() {

@@ -68,9 +68,7 @@ export default function FeaturedProjects() {
               <button
                 key={filter}
                 className={`h-[30px] rounded-[3px] border px-4 text-[11px] font-medium ${
-                  index === 0
-                    ? "border-primary bg-primary text-white"
-                    : "border-line text-heading"
+                  index === 0 ? "border-primary bg-primary text-white" : "border-line text-heading"
                 }`}
               >
                 {filter}
@@ -115,8 +113,7 @@ export default function FeaturedProjects() {
                 <h3 className="font-medium text-heading">{project.name}</h3>
                 <p className="mt-1 text-xs text-muted">{project.location}</p>
                 <p className="mt-2 font-medium text-heading">
-                  {project.price}{" "}
-                  <span className="text-xs font-normal text-muted">Onwards</span>
+                  {project.price} <span className="text-xs font-normal text-muted">Onwards</span>
                 </p>
                 <p className="mt-1 text-[10px] text-muted">{project.type}</p>
                 <div className="mt-1 flex items-center justify-between">
