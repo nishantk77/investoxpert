@@ -11,8 +11,8 @@ type MediaCardProps = {
 
 export default function MediaCard({ image, badge, title, text, faded, children }: MediaCardProps) {
   return (
-    <article className="flex h-full flex-col gap-5 rounded-lg border border-line bg-white p-3 shadow-[0_6px_10px_rgba(0,0,0,0.12)] sm:flex-row">
-      <div className="relative aspect-[246/181] shrink-0 sm:w-[246px]">
+    <article className="flex h-full flex-col gap-5 rounded-lg border border-line bg-white p-3 shadow-card sm:flex-row sm:gap-6 xl:h-[206px]">
+      <div className="relative aspect-[246/181] shrink-0 sm:w-[246px] sm:self-center lg:w-[200px] xl:w-[246px]">
         <Image
           src={image}
           alt=""
@@ -22,22 +22,22 @@ export default function MediaCard({ image, badge, title, text, faded, children }
         />
       </div>
 
-      <div className="flex flex-1 flex-col justify-center">
-        <span className="flex h-[26px] w-[107px] items-center justify-center rounded-[3px] bg-primary text-[10px] font-medium text-white">
+      <div className="flex flex-1 flex-col justify-center *:shrink-0">
+        <span className="flex h-[27px] w-[107px] items-center justify-center rounded-[3px] bg-primary text-[10px] font-medium text-white">
           {badge}
         </span>
-        <h3 className="mt-3 text-[15px] font-medium leading-[22px] text-heading">{title}</h3>
+        <h3 className="mt-[13px] text-[14.8px] font-medium text-black sm:-mr-3">{title}</h3>
         <p
-          className={`mt-2.5 text-[10px] leading-[15px] ${
+          className={`mt-3.5 min-h-[30px] max-w-[230px] text-[10px] font-light ${
             faded
-              ? "min-h-[45px] bg-linear-to-b from-body/90 to-body/20 bg-clip-text text-transparent"
-              : "text-body"
+              ? "bg-linear-to-b from-black from-20% to-black/10 bg-clip-text text-transparent"
+              : "text-black"
           }`}
         >
           {text}
         </p>
-        <div className="mt-3 flex items-center justify-between">
-          <span className="text-[10px] text-body/60">Read more...</span>
+        <div className="mt-3.5 flex items-center justify-between">
+          <span className="text-[9.7px] font-medium text-[#111111]/50">Read more...</span>
           {children}
         </div>
       </div>

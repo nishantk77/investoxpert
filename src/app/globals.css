@@ -2,12 +2,16 @@
 
 @theme inline {
   --font-sans: var(--font-poppins);
+  --font-label: var(--font-inter);
   --color-primary: #e51a4b;
   --color-heading: #070a0f;
   --color-body: #222222;
+  --color-ink: #32353b;
   --color-muted: #a7a7a7;
   --color-line: #ebeded;
   --color-soft: #f7f8f8;
+  --shadow-soft: 0 4px 6px -1px rgb(0 0 0 / 0.2);
+  --shadow-card: 0 8px 14px -2px rgb(0 0 0 / 0.25);
 }
 
 body {

@@ -13,9 +13,9 @@ const developers = [
 
 export default function TrustedDevelopers() {
   return (
-    <section className="bg-soft py-9">
-      <Container className="flex flex-wrap items-center justify-center gap-x-8 gap-y-6 lg:flex-nowrap lg:justify-between lg:gap-6">
-        <p className="w-full border-heading py-1 text-center text-xs font-medium uppercase leading-relaxed text-heading lg:w-auto lg:border-r lg:pr-10 lg:text-left">
+    <section className="flex items-center bg-soft py-9 lg:h-[120px] lg:py-0">
+      <Container className="flex flex-wrap items-center justify-center gap-x-8 gap-y-6 lg:flex-nowrap lg:justify-between lg:gap-3">
+        <p className="w-full border-heading py-0.5 text-center font-label text-xs font-semibold uppercase leading-[18px] text-heading lg:w-auto lg:shrink-0 lg:border-r lg:pr-6 lg:text-left xl:pr-[42px]">
           Our trusted <br className="hidden lg:block" /> developers
         </p>
 
@@ -31,7 +31,7 @@ export default function TrustedDevelopers() {
 
         <a
           href="#projects"
-          className="rounded-md border border-heading px-4 py-3 text-xs font-medium text-heading"
+          className="flex h-[41px] shrink-0 items-center rounded-md border border-heading px-3.5 font-label text-xs font-medium text-heading"
         >
           &amp; 50+ More
         </a>

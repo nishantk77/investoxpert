@@ -63,9 +63,9 @@ export default function InsightsCarousel() {
               <Image
                 src={card.logo}
                 alt={card.source}
-                width={94}
-                height={10}
-                className="h-2.5 w-auto"
+                width={96}
+                height={8}
+                className="h-2 w-auto"
               />
             </MediaCard>
           </div>
@@ -78,14 +78,14 @@ export default function InsightsCarousel() {
           aria-label="Previous insights"
           className="flex size-10 items-center justify-center rounded-full bg-primary/90 text-white xl:absolute xl:-left-[50px] xl:top-1/2 xl:-translate-y-1/2"
         >
-          <ArrowLeft size={20} />
+          <ArrowLeft size={24} strokeWidth={1.5} />
         </button>
         <button
           onClick={showNext}
           aria-label="Next insights"
           className="flex size-10 items-center justify-center rounded-full bg-primary/90 text-white xl:absolute xl:-right-[50px] xl:top-1/2 xl:-translate-y-1/2"
         >
-          <ArrowRight size={20} />
+          <ArrowRight size={24} strokeWidth={1.5} />
         </button>
       </div>
     </div>

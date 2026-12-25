@@ -20,7 +20,7 @@ type LinkColumnProps = {
 function LinkColumn({ title, links }: LinkColumnProps) {
   return (
     <nav aria-label={title}>
-      <h2 className="text-lg font-medium">{title}</h2>
+      <h2 className="text-lg font-semibold">{title}</h2>
       <ul className="mt-3 space-y-3">
         {links.map((link) => (
           <li key={link.label}>
@@ -37,7 +37,7 @@ function LinkColumn({ title, links }: LinkColumnProps) {
 export default function Footer() {
   return (
     <footer id="contact" className="bg-black text-white">
-      <div className="mx-auto grid max-w-[1320px] grid-cols-2 gap-x-6 gap-y-10 px-5 py-16 lg:grid-cols-[386fr_380fr_291fr_223fr] lg:gap-0 lg:pb-[152px] lg:pt-[153px]">
+      <div className="mx-auto grid max-w-[1320px] grid-cols-2 gap-x-6 gap-y-10 px-5 py-16 lg:grid-cols-[386fr_380fr_291fr_223fr] lg:gap-0 lg:pb-[152px] lg:pt-[154px]">
         <div className="col-span-2 sm:col-span-1">
           <Image src="/logos/investoxpert-white.svg" alt="InvestoXpert" width={143} height={60} />
           <p className="mt-6 max-w-[350px] lg:mt-[33px] lg:pr-4">
@@ -47,7 +47,7 @@ export default function Footer() {
         </div>
 
         <address className="col-span-2 space-y-3 not-italic sm:col-span-1">
-          <h2 className="text-lg font-medium">Contact Us</h2>
+          <h2 className="text-lg font-semibold">Contact Us</h2>
           <p className="max-w-[320px] lg:pr-4">
             C-67, 2nd Floor, Sector 63, Noida, Uttar Pradesh 201301 (U.P)
           </p>

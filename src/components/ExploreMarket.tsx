@@ -13,11 +13,10 @@ const cities = [
 
 export default function ExploreMarket() {
   return (
-    <section className="border-b border-line py-14 lg:pb-32 lg:pt-[100px]">
+    <section className="border-b border-line py-14 lg:pb-[126px] lg:pt-[100px]">
       <Container>
         <div className="flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
           <SectionHeading
-            small
             label="Explore Market"
             title="Fastest Growing Real Estate Markets in India"
           />
@@ -27,12 +26,9 @@ export default function ExploreMarket() {
           </p>
         </div>
 
-        <div className="mt-6 grid grid-cols-1 gap-2.5 sm:grid-cols-3 lg:grid-cols-5">
+        <div className="mt-[26px] grid grid-cols-1 gap-2.5 sm:grid-cols-3 lg:grid-cols-5">
           {cities.map((city) => (
-            <article
-              key={city.name}
-              className="overflow-hidden rounded-[5px] bg-white shadow-[0_4px_12px_rgba(0,0,0,0.2)]"
-            >
+            <article key={city.name} className="overflow-hidden rounded-[5px] bg-white shadow-card">
               <div className="relative aspect-[216/124]">
                 <Image
                   src={city.image}
@@ -43,16 +39,17 @@ export default function ExploreMarket() {
                 />
               </div>
 
-              <div className="px-4 pb-3.5 pt-2">
-                <h3 className="font-medium text-heading">{city.name}</h3>
-                <p className="mt-2 text-xs text-muted">
-                  Avg Price <span className="ml-1 text-heading">₹ {city.price}/</span> sq. ft.
+              <div className="px-4 pb-3 pt-[9px]">
+                <h3 className="font-medium text-black">{city.name}</h3>
+                <p className="mt-1.5 text-xs font-light leading-[18px] text-[#8d8d8d]">
+                  Avg Price <span className="ml-1.5 font-medium text-black">₹ {city.price}/</span>{" "}
+                  sq. ft.
                 </p>
                 <a
                   href="#projects"
-                  className="mt-2 flex h-[30px] items-center justify-between rounded border border-line px-3 text-xs text-muted"
+                  className="mt-2 flex h-[31px] items-center justify-between rounded border border-line px-3 text-xs font-medium text-[#a4a4a4]"
                 >
-                  Explore {city.name} <ArrowRight size={14} />
+                  Explore {city.name} <ArrowRight size={14} strokeWidth={2.5} />
                 </a>
               </div>
             </article>

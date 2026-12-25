@@ -27,31 +27,38 @@ const reasons = [
 
 export default function WhyInvestoXpert() {
   return (
-    <section className="bg-[#f4f2f1] py-14 lg:py-[100px]">
+    <section className="bg-[#f3f2f0] py-14 lg:py-[100px]">
       <Container className="flex flex-col gap-8 lg:flex-row lg:justify-between">
         <div className="lg:w-[230px]">
-          <p className="text-[11px] font-medium text-primary">WHY INVESTOXPERT</p>
-          <h2 className="mt-2 text-[21px] font-medium leading-[30px] text-heading">
+          <p className="text-[11.7px] font-medium text-primary">WHY INVESTOXPERT</p>
+          <h2 className="mt-2 text-[20.8px] font-medium text-heading">
             Why Thousands Trust InvestoXpert
           </h2>
-          <p className="mt-2 text-xs font-light leading-[18px] text-body">
+          <p className="mt-2 text-xs font-light leading-[18px] text-heading">
             Backed by market expertise, trusted partnerships, and a client-first approach, we help
             investors make informed real estate decisions with confidence.
           </p>
-          <a href="#" className="mt-2 flex items-center gap-3 text-[11px] font-medium text-heading">
-            Know more about us <ArrowRight size={14} className="text-primary" />
+          <a
+            href="#"
+            className="mt-3 flex items-center gap-2.5 text-[10.6px] font-medium text-black"
+          >
+            Know more about us <ArrowRight size={14} strokeWidth={2.5} className="text-primary" />
           </a>
         </div>
 
-        <div className="grid gap-[17px] sm:grid-cols-2 lg:w-[764px] lg:grid-cols-4">
+        <div className="grid gap-[18px] sm:grid-cols-2 lg:w-[764px] lg:grid-cols-4">
           {reasons.map((reason) => (
             <article
               key={reason.title}
-              className="rounded-md bg-white pb-6 pl-4 pr-3 pt-[18px] shadow-[0_2px_4px_rgba(0,0,0,0.15)]"
+              className="rounded-md bg-white pb-6 pl-[18px] pr-3.5 pt-5 text-[#111111] shadow-soft"
             >
               <Image src={reason.icon} alt="" width={49} height={49} />
-              <h3 className="mt-2 text-[12.5px] font-semibold text-heading">{reason.title}</h3>
-              <p className="mt-2 text-xs font-light leading-[18px] text-body">{reason.text}</p>
+              <h3 className="mt-[7px] text-[12.5px] font-semibold tracking-[-0.01em]">
+                {reason.title}
+              </h3>
+              <p className="mt-[9px] text-xs font-light leading-[18px] tracking-[-0.01em]">
+                {reason.text}
+              </p>
             </article>
           ))}
         </div>

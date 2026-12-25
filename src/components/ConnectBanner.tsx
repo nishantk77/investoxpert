@@ -8,23 +8,23 @@ export default function ConnectBanner() {
       <div className="relative mx-auto max-w-[1440px]">
         <Container className="pt-14 lg:pb-[134px] lg:pt-[99px]">
           <div className="lg:w-[55%] xl:w-[760px]">
-            <h2 className="text-3xl font-medium leading-tight text-heading lg:text-[40px] lg:leading-[56px] xl:text-[55px] xl:leading-[80px]">
+            <h2 className="text-3xl font-medium leading-tight tracking-[-0.01em] text-[#111111] lg:text-[40px] lg:leading-[56px] xl:text-[56px] xl:leading-[80px]">
               Your Dream Home Is Just One Connection Away
             </h2>
-            <p className="mt-4 leading-7 text-body lg:mt-[27px] xl:text-xl xl:leading-[38px]">
+            <p className="mt-4 leading-7 tracking-[-0.005em] text-[#111111] lg:mt-[27px] xl:text-xl xl:leading-[38px]">
               A personalized experience, expert guidance, and the right opportunities, all connected
               to help you invest with confidence.
             </p>
             <a
               href="#contact"
-              className="mt-7 inline-flex h-14 items-center gap-8 rounded-md bg-primary px-3.5 text-lg font-medium text-white"
+              className="mt-7 inline-flex h-14 items-center gap-[26px] rounded-md bg-primary px-3.5 text-lg font-medium text-white lg:text-[18.6px]"
             >
-              Connect With Us Now <ArrowRight size={16} />
+              Connect With Us Now <ArrowRight size={16} strokeWidth={2.5} />
             </a>
           </div>
         </Container>
         <Image
-          src="/images/cta/family.webp"
+          src="/images/cta/family-reflection.webp"
           alt="A happy family holding a small model house"
           width={1102}
           height={764}

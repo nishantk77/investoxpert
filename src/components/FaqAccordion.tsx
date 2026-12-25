@@ -45,7 +45,7 @@ export default function FaqAccordion() {
               type="button"
               aria-expanded={isOpen}
               onClick={() => setOpenIndex(isOpen ? null : index)}
-              className="flex w-full cursor-pointer items-center justify-between gap-4 py-2.5 text-left text-heading lg:py-[5px]"
+              className="flex w-full cursor-pointer items-center justify-between gap-4 py-2.5 text-left font-light text-black lg:py-[5px]"
             >
               {faq.question}
               <Icon size={12} strokeWidth={3} className="shrink-0 text-primary" />

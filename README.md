@@ -39,9 +39,9 @@ npm run lint    # ESLint
 ```
 src/
   app/
-    layout.tsx      root layout: font, metadata, global styles
+    layout.tsx      root layout: fonts, metadata, global styles
     page.tsx        homepage: one line per section
-    globals.css     Tailwind import and design tokens (colours, font)
+    globals.css     Tailwind import and design tokens (colours, fonts, shadows)
     icon.svg        browser tab icon
   components/
     shared
@@ -61,7 +61,7 @@ src/
 public/
   images/   photos, converted to WebP
   logos/    brand and developer logos
-  icons/    icons exported from Figma
+  icons/    SVG icons, most of them exported from Figma
 ```
 
 All component files sit directly in `src/components`. The grouping above is only to explain them.
@@ -71,9 +71,9 @@ All component files sit directly in `src/components`. The grouping above is only
 - **One component per section.** `page.tsx` only lists the sections in order, so the page can be read top to bottom in a few lines.
 - **Shared pieces are written once.** `Container`, `SectionHeading` and `MediaCard` are reused instead of repeating the same classes.
 - **Content is kept as data.** Lists such as developers, projects, offices and FAQs are arrays at the top of each file and rendered with `map`. Adding or changing an item means editing the array, not the markup. In a real project this data would come from an API.
-- **Design tokens.** Brand colours and the font are defined once in `globals.css` and used through Tailwind classes such as `bg-primary` and `text-heading`.
+- **Design tokens.** Colours, fonts and card shadows are defined once in `globals.css` and used through Tailwind classes such as `bg-primary` and `text-heading`.
 - **Images.** All photos use `next/image`, which serves the right size for each screen and lazy loads images below the fold. The hero image is preloaded because it is the first thing visible.
-- **Font.** Poppins is loaded with `next/font`, so it is self-hosted and does not cause layout shift.
+- **Fonts.** Poppins is the main font. The design uses Inter for the small text on cards and badges, so Inter is loaded too, without preloading because it is only needed below the hero. Both come through `next/font`, so they are self-hosted and do not cause layout shift.
 - **Responsiveness.** Styles are written mobile first. Classes without a prefix apply to phones, and `sm:`, `lg:` and `xl:` classes adjust the layout for larger screens. The Figma file has only a 1440px desktop frame, so the tablet and mobile layouts are not from the design. They keep the same order and hierarchy.
 - **Semantic HTML and accessibility.** One `h1` on the page, `h2` for section headings, `h3` for cards, `alt` text on images, real buttons for tabs, carousels and the accordion, with `aria-expanded` and `aria-pressed` where they apply.
 
@@ -93,7 +93,8 @@ This homepage has no data that changes per request, so Next.js prerenders it onc
 
 ## Checks
 
-- Compared with the Figma frame at 1440px, and checked at 390, 768, 1024 and 1920px with no sideways scrolling.
+- Compared with the Figma frame at 1440px. Font sizes, weights and colours come from the Figma properties, and text positions were measured to be within a few pixels of the design.
+- Checked at 360, 390, 640, 768, 1024, 1280 and 1920px with no sideways scrolling.
 - PageSpeed Insights on the live site (25 December 2026), same scores on mobile and desktop: Performance 100, Accessibility 96, Best Practices 100, SEO 100. The missing accessibility points are for light grey text whose colour comes from the design.
 
 ## Assumptions and decisions
@@ -102,6 +103,7 @@ This homepage has no data that changes per request, so Next.js prerenders it onc
 - The design has only the FAQ questions. The answers are short placeholder text and should be replaced with the company's own.
 - No video files were provided, so the play buttons on the testimonials are only visual.
 - Project filters, "View Details" and links to pages outside this assignment (Careers, Blog, Privacy Policy and similar) are also only visual.
-- Some Figma sizes are fractional (for example 15.36px). I rounded them to the nearest whole value.
-- The design uses Inter and Manrope in a few small places. I used Poppins everywhere to keep one font file and a consistent look.
-- Common icons (arrows, search, chevrons) come from lucide-react instead of being exported one by one from Figma.
+- Some Figma sizes are fractional (for example 15.36px). I rounded them to one decimal place.
+- The "Our trusted developers" line uses Manrope in the design. I used Inter there instead of loading a third font for three words.
+- In three places the design is slightly off its own grid (project cards, insight cards and the main play button). I lined them up with the page grid.
+- Arrows, search and play icons come from lucide-react. A few small icons were not in the exported assets (building, phone, mail, sparkles, calendar, attendees and the question mark), so they are redrawn as SVG to match the design.

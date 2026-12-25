@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, UserRoundCheck } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import { useState } from "react";
 
@@ -40,12 +40,12 @@ export default function EventsCarousel() {
   }
 
   return (
-    <div className="relative min-w-0 flex-1">
-      <div className="flex snap-x gap-1.5 overflow-x-auto">
+    <div className="flex min-w-0 flex-1 items-center gap-[29px]">
+      <div className="flex min-w-0 flex-1 snap-x gap-1.5 overflow-x-auto">
         {cards.map((event, index) => (
           <article
             key={event.title}
-            className={`relative h-[194px] w-60 shrink-0 snap-start overflow-hidden rounded-lg text-white lg:w-auto lg:shrink lg:basis-0 ${
+            className={`relative h-[194px] w-60 shrink-0 snap-start overflow-hidden rounded-[7px] text-white lg:w-auto lg:shrink lg:basis-0 ${
               index === 0 ? "lg:grow-[316]" : "lg:grow-[169]"
             }`}
           >
@@ -57,13 +57,14 @@ export default function EventsCarousel() {
               className="object-cover"
             />
             <div className="absolute inset-0 bg-linear-to-t from-black/80 to-transparent to-60%" />
-            <div className="absolute bottom-3 left-3 right-3 text-[11px] lg:text-[8.5px]">
-              <h3 className="max-w-[130px] font-semibold uppercase leading-[14px] lg:max-w-[90px] lg:leading-[11px]">
+            <div className="absolute inset-x-[11px] bottom-2 text-[11px] tracking-[-0.01em] lg:text-[8.2px]">
+              <h3 className="max-w-[130px] text-balance font-bold uppercase leading-[14px] lg:max-w-20 lg:leading-[10.6px]">
                 {event.title}
               </h3>
-              <p className="mt-1">{event.city}</p>
+              <p className="mt-0.5 font-light">{event.city}</p>
               <p className="mt-1 flex items-center gap-1">
-                <UserRoundCheck size={11} /> {event.attendees} Attendees
+                <Image src="/icons/attendees.svg" alt="" width={11} height={11} />
+                {event.attendees} Attendees
               </p>
             </div>
           </article>
@@ -73,9 +74,9 @@ export default function EventsCarousel() {
       <button
         onClick={showNext}
         aria-label="Next event"
-        className="absolute -right-[50px] top-1/2 hidden size-10 -translate-y-1/2 items-center justify-center rounded-full bg-primary/90 text-white xl:flex"
+        className="hidden size-10 shrink-0 cursor-pointer items-center justify-center rounded-full bg-primary/90 text-white xl:flex"
       >
-        <ArrowRight size={20} />
+        <ArrowRight size={24} strokeWidth={1.5} />
       </button>
     </div>
   );

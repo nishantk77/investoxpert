@@ -41,9 +41,11 @@ export default function Awards() {
           label="AWARD & RECOGNITION"
           title="A Decade of Trust. A Legacy of Excellence."
           subtitle="Our achievements are a reflection of the trust of our clients, the strength of our partnerships, and our commitment to raising industry standards."
+          labelStyle="text-[15.6px] tracking-[-0.01em]"
+          titleStyle="mt-2.5 text-[25.7px] tracking-[-0.01em]"
         />
 
-        <div className="mt-3 grid gap-x-9 gap-y-10 lg:grid-cols-2">
+        <div className="mt-[11px] grid gap-x-9 gap-y-10 lg:grid-cols-2">
           {awards.map((award) => (
             <MediaCard
               key={award.title}
@@ -52,14 +54,14 @@ export default function Awards() {
               title={award.title}
               text={award.text}
             >
-              <span className="text-[11px] font-medium text-heading">{award.source}</span>
+              <span className="text-[11px] font-medium text-[#111111]">{award.source}</span>
             </MediaCard>
           ))}
         </div>
 
         <a
           href="#"
-          className="mt-9 flex h-[34px] items-center justify-center rounded-[5px] bg-primary text-[11px] font-medium text-white"
+          className="mt-9 flex h-[34px] items-center justify-center rounded-[5px] bg-primary text-[11.5px] font-medium text-white shadow-soft"
         >
           Click Here To View All
         </a>
